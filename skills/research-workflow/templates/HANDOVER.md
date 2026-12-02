@@ -39,7 +39,7 @@ Interpretation (hypothesis, not yet shown): <...>
 - Running jobs: <IDs, expected end, where output lands, how to check>
 - Code: <branch, commit, uncommitted changes?>
 - Files created outside this folder: <path — keep/delete — why>
-- Cost: <GPU-h, CPU-h, GB·h from the job ledger, or "no jobs">
+- Cost: <GPU-h, CPU-h, GB·h measured from the scheduler's accounting (e.g. `sacct`), or "no jobs">
 
 ## To resume
 
